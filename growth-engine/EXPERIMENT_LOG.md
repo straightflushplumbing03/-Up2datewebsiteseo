@@ -653,8 +653,119 @@ Data: `data/gemini_slate_stability_2026-11-15.json` (all 80 conclusive `gemini_s
 - **Re-measure:** 2026-12-14. Read: any target `cited`/`mentioned`/`recommended` = signal; 0/4 = no effect yet.
 - **Confounders:** open PRs #207/#209 may merge in the window; single engine; one search per query.
 
-## 2026-11-18 — exp-2026-11-03-indexnow-split: day-15 read = never started; closed as contaminated; replaced by a domain-level Bing entry test (experiments crew)
+## 2026-11-16 — interim read 1/3 of exp-2026-11-15-gemini-slate-persistence + two new pre-registered reads
 
+Source: `public.ai_visibility_observations`, Gemini weekly board run of 2026-11-16 15:31 UTC
+(10 rows, gemini-flash-latest, 0 errors). Docs only; no site pages changed.
+### Run 1 of 3: miss
+- "who can locate a hidden water leak in Laguna Niguel?" on 11-16: `straightflushplumbingoc.com`
+  **not** in the 8 source domains and the name is absent. The slate's four core domains (efficientplumbing,
+  leakstar, lagunaniguelcaplumbingpros, streamlineplumbing.org: 9/9 runs each) all held; the new
+  entrants this week were hummelplumbing.com, lagunaniguelplumber.org and proplumberlagunaniguel.com.
+- Likelihood of one miss: incumbent (p = 0.72) 0.28, typical entrant (p = 0.25) 0.75. Starting from
+  even odds, the chance we behave like an incumbent is now about **27%**.
+- Outcomes still possible over 11-23 and 11-30:
+| Next 2 runs | Final tally | Verdict | P if incumbent | P if entrant |
+|---|---|---|---|---|
+| both cited | 2 of 3 | sticky | 52% | 6% |
+| one cited | 1 of 3 | inconclusive | 40% | 38% |
+| neither cited | 0 of 3 | churn entrant | 8% | 56% |
+- Read date unchanged: **2026-12-01**.
+### Secondary: our name appeared on a different query, without our domain
+- "best leak detection company in Laguna Niguel" (the loosest slate, Jaccard 0.34) classified
+  **mentioned**: "Straight Flush Plumbing and Leak Detection", listed 5th of 5 companies. Our domain is
+  **not** among the 9 sources (hummel, asl, americanleakdetection, thumbtack, lagunaniguelplumbingco,
+  efficientplumbing, leakstar, birdeye, streamline). Base rate of entry into another query's slate: still
+  1 in 90 rows (domain-level); this is the first name-only mention in 90 Gemini rows.
+- The descriptors Gemini attached are **not** on our site and **not** in APPROVED_CLAIMS:
+  "local favorite with exceptional word-of-mouth reviews", "honest second opinions", "customers often
+  call them when larger franchise plumbers give quotes for an entire home repipe". Only "owner-operated"
+  and "local" match approved claims. `grep -ril "second opinion\|word of mouth\|franchise"` over the
+  site's .html returns nothing.
+- Name-twin risk: a second HomeAdvisor profile, `rated.straightflushplumbing.156419033`, is a
+  "Straight Flush Plumbing", owner-operated ("Ask for Jeremiah"), license "Ca #956123", 5.0 from 42
+  reviews, newest Jul 2021, with a Humboldt County reference — i.e. the north-coast twin, not us. Together
+  with `rated.StraightFlushPlumbing.40722669` (flagged 11-13) there are now **two** twin profiles on a
+  domain Gemini and Claude both read. The "word-of-mouth reviews" line may be a blend of the twin's
+  reviews with our location. Unverified: the grounding redirect URLs do not show which page was used.
+### Natural experiment: hummelplumbing.com jumped from 3/10 to 9/10 Gemini answers in one week
+- Gemini rows citing hummelplumbing.com: 10-23 2/10, 10-26 4/10, 11-01 19/40, 11-02 4/10, 11-09 3/10,
+  **11-16 9/10** (named in 8/10). Sources per answer rose to 8.5 (from 7.4 on 10-23).
+- Its Laguna Niguel page (`hummelplumbing.com/locations/laguna-niguel`, read 11-16): neighborhood list
+  (Marina Hills, Bear Brand, Beacon Hill, Niguel Summit, Crown Valley corridor, Kite Hill), a city FAQ
+  with direct answers, and a "5.0 stars across 140+ Google reviews" line on every page. No visible
+  update date, so the cause of the jump cannot be dated from the page.
+- Ours (`cities/laguna-niguel.html`): 10 FAQ Q&As in JSON-LD, names Bear Brand, Crown Valley and Niguel
+  Summit. The visible feature gap is the review-count line, which we cannot add without the owner
+  confirming the live Google count (APPROVED_CLAIMS, RESTRICTED).
+### exp-2026-11-16-gemini-name-attribution (pre-registered before the 11-23 run)
+- **Question:** when Gemini names "Straight Flush" without citing our domain, is it describing us?
+- **Data:** every Gemini row with `answer_excerpt ILIKE '%straight flush%'`, 11-23 → 12-28 (6 runs).
+- **Classify each naming:**
+  - **A — attributed to us:** our domain in `domains`.
+  - **B — name-only, consistent:** no domain; every descriptor is in APPROVED_CLAIMS (owner-operated,
+    Laguna Niguel, Lance, diagnose-first, acoustic/electronic/thermal).
+  - **C — name-only, contaminated:** any descriptor not in APPROVED_CLAIMS or tied to the twin (review
+    counts/ratings, "Jeremiah", #956123, Humboldt/Eureka, "word-of-mouth", "second opinions").
+  - 11-16 counts as **C** (baseline).
+- **Read rule at 12-29:** ≥ 2 A → the site path works on Gemini; continue rank work. Any further C →
+  escalate the twin cleanup to the owner (HomeAdvisor profile correction request / own verified
+  profile), because Gemini is already merging the entities. Only B → name-only mention is benign.
+- **Hummel tracker (same runs, no cost):** hummelplumbing.com ≥ 7/10 on both 11-23 and 11-30 → a
+  sticky climber; record which of its features we lack. Back to ≤ 4/10 → 11-16 was a slate wobble.
+- **Limits:** one model, one weekly run, 10 fixed queries; descriptor matching is manual; the twin link
+  is inferred, not observed.
+### exp-2026-11-04-gsc-rank-gate — 2026-11-17 check 2 of 4: **still consistent with supported; the cited page fell off Google and the citation went with it**
+Data: `data/gsc_rank_gate_check_2026-11-17.json` (GSC page × date, current window 11-10 → 11-16,
+vs the Gemini board run of 11-16). Read one day before the scheduled 11-18 date because the paired
+Gemini run is already in.
+| Board query | Target page | GSC pos (impr), 11-10 → 11-16 | 11-02 → 11-09 | Gemini 11-09 → 11-16 |
+| hidden water leak, Laguna Niguel | services/leak-detection-laguna-niguel | **no impr since 11-07** | 7.0 (9) | named + cited → **absent** |
+| best leak detection, Laguna Niguel | services/leak-detection-laguna-niguel | no impr | 7.0 (9) | absent → **named, not cited** |
+| slab leak, Laguna Niguel | services/slab-leak-detection-laguna-niguel | no impr since 11-03 | 9 (1) | absent → absent |
+| leak detection, Dana Point | services/leak-detection-dana-point | 2 (1), 11-11 only | 5.5 (4) | absent → absent |
+| plumber, Laguna Niguel | cities/laguna-niguel | 51.3 (6) | 20.9 (7) | absent → absent |
+| plumbers, San Clemente (control) | cities/san-clemente | 76.9 (8) | 31.2 (6) | absent → absent |
+| slab leak, Mission Viejo | services/slab-leak-detection-mission-viejo | 75.0 (4) | 62.1 (14) | absent → absent |
+| repiping, Mission Viejo | services/pex-repiping-mission-viejo | 80.0 (8) | 75.4 (8) | absent → absent |
+| plumber, Ladera Ranch (control) | cities/ladera-ranch | 63.5 (22) | 61.4 (23) | absent → absent |
+| emergency, South OC (control) | services/emergency-plumbing | 56.1 (9) | 57.7 (11) | absent → absent |
+- **The one cited page lost its Google visibility, then lost the Gemini citation.** The Laguna Niguel
+  leak page showed at 4–12 on 11-03 → 11-07 and has had **zero impressions from 11-08 to 11-16**. It is
+  still "Submitted and indexed", self-canonical, last crawled 11-02. So this is not de-indexing, and it
+  can't come from our edits after 11-02, because Google has not re-crawled the page since then. The most
+  likely reading is the usual new-page bump fading: a new page is tried near the top for a few days, then
+  re-ranked. The 11-09 citation came inside that window. The 11-16 miss came after it.
+- **What this means for the persistence test (exp-2026-11-15):** the "incumbent" prior (p = 0.72)
+  assumed our position holds. The page now has no measured position, so read 11-23 and 11-30 expecting
+  the entrant rate or lower. A hit on either date while GSC still shows no impressions would be a
+  **refute signal** for this test.
+- **The 11-16 name-only mention is not a page-rank event.** "Best leak detection company in Laguna
+  Niguel" named us while our domain was not among the sources and the page had no impressions. Under
+  the letter of the pre-registered rule ("cited **or named** while > 20 = refuted") that is a refute
+  candidate. Recorded as such. Our reading: the name came from a third-party source, possibly the
+  HomeAdvisor name twin (see exp-2026-11-16-gemini-name-attribution). A page rank can't gate a name that
+  didn't come from our page. **Proposed amendment, stated after the data and so flagged as post hoc:**
+  from check 3 on, the gate counts **cited** rows only. Name-only rows go to the name-attribution test.
+  Both readings are reported here: cited-only = 0 refute signals; cited-or-named = 1 refute candidate
+  with an off-site source.
+- **Dana Point refutation watch:** week 2 at ≤ 10, but on a single impression (pos 2, 11-11), absent on
+  Gemini. That is 2 of the 3 weeks the refute rule needs, on thin data. Check 3 decides it. If 11-25
+  again shows ≤ 10 on ≥ 3 impressions and absent, record **refuted for Dana Point**.
+- **Sitewide drift (confounder, both arms):** 739 → 597 impressions, weighted position ≈ 59 → 66 week over
+  week. The two controls with volume (Ladera, emergency) held at ±2. San Clemente and the Laguna Niguel
+  city page fell, but on 6–8 impressions, inside the ±10 A/A noise band.
+- **Live SERP probe:** attempted for 3 Laguna Niguel queries; OpenSEO returned INSUFFICIENT_CREDITS
+  (no spend). The "fell off page 1" reading rests on GSC impressions alone.
+- **Limits:** page-level position mixes queries; 0–22 impressions per page; GSC's last ~3 days may be
+  incomplete (a late 11-14 → 11-16 impression for the Laguna Niguel page would weaken the "zero since
+  11-08" claim, so re-pull at check 3). One Gemini model, one weekly run.
+- **Decision it moves:** the gate looks real in both directions. Visibility on page 1 came with a
+  citation, and losing it came with losing the citation. Getting a page cited once is not enough; it
+  has to *hold* page 1 after the new-page window. That favours authority and links over more new
+  pages, which is the decision this test was built to drive. Not yet a final read (2 of 4 checks).
+- **Next checks:** 11-25, 12-02, same table, plus the named-page daily series.
+## 2026-11-18 — exp-2026-11-03-indexnow-split: day-15 read = never started; closed as contaminated; replaced by a domain-level Bing entry test (experiments crew)
 - **Day 0 never happened.** #116 merged 11-09, but no `indexnow_submit.py --send` is recorded in
   this log, the repo, or the HQ database (events/tasks/approvals/work_orders searched for "indexnow").
   The 11-18 ai-visibility reading "the treatment arm is also unindexed, so IndexNow alone did not work"
@@ -687,9 +798,7 @@ Data: `data/gemini_slate_stability_2026-11-15.json` (all 80 conclusive `gemini_s
   a **domain-level** Bing state (never verified/submitted, or crawl errors left over from the Aug–Oct
   403s), not a per-page discovery problem. Per-page split tests are the wrong instrument until the
   domain has at least one page in.
-
 ## exp-2026-11-18-bing-domain-entry — does a Bing Webmaster submission get the domain into the Bing-family index?
-
 - **Question:** after the owner verifies the site in Bing Webmaster Tools and submits `sitemap.xml`
   (plus, with owner OK, one full-sitemap IndexNow send), does any first-party page appear in the
   Bing-family index within 14 days?
