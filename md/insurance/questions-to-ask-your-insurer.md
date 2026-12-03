@@ -65,4 +65,4 @@ Coverage details vary widely by policy and provider. These questions help you ge
 We'll diagnose first so you walk into that call informed.
 
 
- [Schedule Now](https://straightflushplumbingoc.com/contact.html)
+ [Call (949) 374-6524](tel:+19493746524)[Schedule Online](https://straightflushplumbingoc.com/contact.html)

@@ -15,7 +15,7 @@
 
 The first few hours after discovering a leak matter — both for limiting damage and for supporting any insurance claim that may follow.
 
- [Schedule Emergency Diagnosis](https://straightflushplumbingoc.com/contact.html)
+ [Call (949) 374-6524](tel:+19493746524)[Schedule a Diagnosis](https://straightflushplumbingoc.com/contact.html)
 
 
 
@@ -53,7 +53,7 @@ Where safe to wait, avoid discarding damaged materials before documentation is c
 
 ### Call for diagnosis
 
-Get a professional, documented diagnosis of the source before repairs begin.
+Get a professional, documented diagnosis of the source before repairs begin. Call [(949) 374-6524](tel:+19493746524).
 
 
  05
@@ -102,4 +102,4 @@ Once the source is confirmed and your claim (if any) is underway, move forward w
 Call us and we'll help you figure out the right next step.
 
 
- [Schedule Now](https://straightflushplumbingoc.com/contact.html)
+ [Call (949) 374-6524](tel:+19493746524)[Schedule Online](https://straightflushplumbingoc.com/contact.html)
