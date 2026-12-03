@@ -1,4 +1,4 @@
-# Leak Detection Services | Acoustic & Thermal Detection
+# Leak Detection in South Orange County | Acoustic & Thermal
 
 > AI-readable Markdown mirror of the canonical HTML page: https://straightflushplumbingoc.com/services/leak-detection.html
 > Section: Services
@@ -158,7 +158,7 @@ We explain what we found and your realistic options.
 
 
 
- Related reading
+ From the blog
 
 [Why plumbing quotes vary so much](https://straightflushplumbingoc.com/academy/why-two-plumbers-give-different-quotes.html) · [How long slab leak repair takes](https://straightflushplumbingoc.com/academy/how-long-does-slab-leak-repair-take.html)
 
@@ -220,7 +220,7 @@ Most homes: $365 to $525. What moves the price, and when insurance reimburses it
 
 
 
-Local details: [hidden water leak detection in Laguna Niguel](https://straightflushplumbingoc.com/services/leak-detection-laguna-niguel.html), [leak detection in Dana Point](https://straightflushplumbingoc.com/services/leak-detection-dana-point.html), [leak detection in San Clemente](https://straightflushplumbingoc.com/services/leak-detection-san-clemente.html), [leak detection in Mission Viejo](https://straightflushplumbingoc.com/services/leak-detection-mission-viejo.html), [leak detection in Laguna Beach](https://straightflushplumbingoc.com/services/leak-detection-laguna-beach.html), [leak detection in San Juan Capistrano](https://straightflushplumbingoc.com/services/leak-detection-san-juan-capistrano.html), [leak detection in Laguna Hills](https://straightflushplumbingoc.com/services/leak-detection-laguna-hills.html), [leak detection in Ladera Ranch](https://straightflushplumbingoc.com/services/leak-detection-ladera-ranch.html), [leak detection in Rancho Santa Margarita](https://straightflushplumbingoc.com/services/leak-detection-rancho-santa-margarita.html), [leak detection in Lake Forest](https://straightflushplumbingoc.com/services/leak-detection-lake-forest.html) and [leak detection in Laguna Woods](https://straightflushplumbingoc.com/services/leak-detection-laguna-woods.html). We also do leak detection in [Aliso Viejo](https://straightflushplumbingoc.com/cities/aliso-viejo.html).
+Local details: [hidden water leak detection in Laguna Niguel](https://straightflushplumbingoc.com/services/leak-detection-laguna-niguel.html), [leak detection in Dana Point](https://straightflushplumbingoc.com/services/leak-detection-dana-point.html), [leak detection in San Clemente](https://straightflushplumbingoc.com/services/leak-detection-san-clemente.html), [leak detection in Mission Viejo](https://straightflushplumbingoc.com/services/leak-detection-mission-viejo.html), [leak detection in Laguna Beach](https://straightflushplumbingoc.com/services/leak-detection-laguna-beach.html), [leak detection in San Juan Capistrano](https://straightflushplumbingoc.com/services/leak-detection-san-juan-capistrano.html), [leak detection in Laguna Hills](https://straightflushplumbingoc.com/services/leak-detection-laguna-hills.html), [leak detection in Ladera Ranch](https://straightflushplumbingoc.com/services/leak-detection-ladera-ranch.html), [leak detection in Rancho Santa Margarita](https://straightflushplumbingoc.com/services/leak-detection-rancho-santa-margarita.html), [leak detection in Lake Forest](https://straightflushplumbingoc.com/services/leak-detection-lake-forest.html) and [leak detection in Laguna Woods](https://straightflushplumbingoc.com/services/leak-detection-laguna-woods.html). We also do leak detection in [Aliso Viejo](https://straightflushplumbingoc.com/services/leak-detection-aliso-viejo.html).
 
 
 
@@ -233,6 +233,14 @@ Local details: [hidden water leak detection in Laguna Niguel](https://straightfl
 
 
 ## Common questions
+
+
+
+ How can I tell if I have a hidden leak before calling anyone? +
+
+
+Use your water meter. Turn off every faucet, appliance and irrigation zone, note the meter reading, and check it again after 30 minutes without using any water. If it moved, water is leaving the system somewhere. Next, close the shutoff valve behind each toilet and check again, because a worn flapper is a common cause. If the meter still moves, close the main valve where the line enters the house: if the meter stops, the leak is inside the home, possibly under the slab; if it keeps moving, the leak is more likely on the line between the meter and the house. That result is exactly what leak detection then pinpoints. Our [water meter test guide](https://straightflushplumbingoc.com/academy/water-meter-still-moving-everything-off.html) walks through each step.
+
 
 
 
@@ -255,7 +263,7 @@ General leak detection covers leaks anywhere in the system, including walls, cei
  Will my insurance cover leak detection? +
 
 
-Coverage depends on your policy and the cause of the loss. Many policies address the resulting water damage rather than the plumbing repair itself. We document what we find so you have clear evidence for a claim, and our insurance resources cover what to ask your provider.
+If you are filing an insurance claim, insurance typically reimburses the leak detection cost. Coverage for the repair and any water damage depends on your policy and the cause of the loss, and many policies address the resulting water damage rather than the plumbing repair itself. We document what we find so you have clear findings to bring to your insurer, and our [insurance resources](https://straightflushplumbingoc.com/insurance/) cover what to ask your provider.
 
 
 
