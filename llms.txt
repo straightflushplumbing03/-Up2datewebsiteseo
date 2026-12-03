@@ -35,11 +35,13 @@
   - [Leak detection in Laguna Hills](https://straightflushplumbingoc.com/services/leak-detection-laguna-hills.html)
   - [Leak detection in Ladera Ranch](https://straightflushplumbingoc.com/services/leak-detection-ladera-ranch.html)
   - [Leak detection in Rancho Santa Margarita](https://straightflushplumbingoc.com/services/leak-detection-rancho-santa-margarita.html)
+  - [Leak detection in Aliso Viejo](https://straightflushplumbingoc.com/services/leak-detection-aliso-viejo.html)
 - [Slab Leak Detection](https://straightflushplumbingoc.com/services/slab-leak-detection.html) — Core specialty: pinpointing leaks under concrete foundations with minimal disruption
   - [Slab leak detection in Laguna Niguel](https://straightflushplumbingoc.com/services/slab-leak-detection-laguna-niguel.html)
   - [Slab leak detection in Dana Point](https://straightflushplumbingoc.com/services/slab-leak-detection-dana-point.html)
   - [Slab leak detection in Mission Viejo](https://straightflushplumbingoc.com/services/slab-leak-detection-mission-viejo.html)
   - [Slab leak detection in San Clemente](https://straightflushplumbingoc.com/services/slab-leak-detection-san-clemente.html)
+  - [Slab leak detection in Laguna Hills](https://straightflushplumbingoc.com/services/slab-leak-detection-laguna-hills.html)
 - [PEX Repiping](https://straightflushplumbingoc.com/services/pex-repiping.html) — Whole-house copper elimination recommended only after diagnosis shows it is needed
   - [PEX repiping in Laguna Niguel](https://straightflushplumbingoc.com/services/pex-repiping-laguna-niguel.html)
   - [PEX repiping in Dana Point](https://straightflushplumbingoc.com/services/pex-repiping-dana-point.html)
@@ -51,6 +53,7 @@
   - [Water heater repair in San Clemente](https://straightflushplumbingoc.com/services/water-heater-repair-san-clemente.html)
   - [Water heater repair in Mission Viejo](https://straightflushplumbingoc.com/services/water-heater-repair-mission-viejo.html)
   - [Water heater repair in Laguna Hills](https://straightflushplumbingoc.com/services/water-heater-repair-laguna-hills.html)
+  - [Water heater repair in Rancho Santa Margarita](https://straightflushplumbingoc.com/services/water-heater-repair-rancho-santa-margarita.html)
 - [Drain Services](https://straightflushplumbingoc.com/services/drain-services.html)
   - [Drain cleaning in Laguna Hills](https://straightflushplumbingoc.com/services/drain-cleaning-laguna-hills.html)
 - [Plumbing Repair](https://straightflushplumbingoc.com/services/plumbing-repair.html)
@@ -59,10 +62,15 @@
 ## Education & guides (highly citable)
 - Leak Detection Academy (20+ articles): https://straightflushplumbingoc.com/academy/
 - Homeowner FAQ (50 questions: hidden leaks, slab leaks, PEX repiping, emergencies, pricing, insurance): https://straightflushplumbingoc.com/faq/ (Markdown: https://straightflushplumbingoc.com/md/faq.md)
-- Leak detection cost guide: https://straightflushplumbingoc.com/guides/leak-detection-cost.html
-- Slab leak repair cost guide: https://straightflushplumbingoc.com/guides/slab-leak-repair-cost.html
-- Repair vs reroute vs repipe: https://straightflushplumbingoc.com/guides/repair-vs-reroute-vs-repipe.html
-- Insurance Resource Center: https://straightflushplumbingoc.com/insurance/
+- Leak detection cost guide: https://straightflushplumbingoc.com/guides/leak-detection-cost.html (Markdown: https://straightflushplumbingoc.com/md/guides/leak-detection-cost.md)
+- Slab leak repair cost guide: https://straightflushplumbingoc.com/guides/slab-leak-repair-cost.html (Markdown: https://straightflushplumbingoc.com/md/guides/slab-leak-repair-cost.md)
+- Repair vs reroute vs repipe: https://straightflushplumbingoc.com/guides/repair-vs-reroute-vs-repipe.html (Markdown: https://straightflushplumbingoc.com/md/guides/repair-vs-reroute-vs-repipe.md)
+- Insurance Resource Center: https://straightflushplumbingoc.com/insurance/ (Markdown: https://straightflushplumbingoc.com/md/insurance/index.md)
+  - Does insurance cover slab leaks?: https://straightflushplumbingoc.com/insurance/does-insurance-cover-slab-leaks.html (Markdown: https://straightflushplumbingoc.com/md/insurance/does-insurance-cover-slab-leaks.md)
+  - What to do after a leak: https://straightflushplumbingoc.com/insurance/what-to-do-after-a-leak.html (Markdown: https://straightflushplumbingoc.com/md/insurance/what-to-do-after-a-leak.md)
+  - Claim documentation checklist: https://straightflushplumbingoc.com/insurance/documentation-checklist.html (Markdown: https://straightflushplumbingoc.com/md/insurance/documentation-checklist.md)
+  - Questions to ask your insurer: https://straightflushplumbingoc.com/insurance/questions-to-ask-your-insurer.html (Markdown: https://straightflushplumbingoc.com/md/insurance/questions-to-ask-your-insurer.md)
+  - Do's and don'ts when talking to your insurer: https://straightflushplumbingoc.com/insurance/dos-and-donts-talking-to-insurance.html (Markdown: https://straightflushplumbingoc.com/md/insurance/dos-and-donts-talking-to-insurance.md)
 - South OC copper-era slab leak specialist guide: https://straightflushplumbingoc.com/south-oc-slab-leak-specialist.html
 
 ## Machine-readable files (for AI agents and crawlers)
