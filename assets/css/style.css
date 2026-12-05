@@ -88,7 +88,7 @@ p{ margin:0; }
 /* The full nav needs ~1.2k px (brand + 7 links + phone + CTA). Below that the
    flex-shrunk links broke inside words ("Servic/es"); collapse them into the
    existing hamburger menu while keeping the phone and CTA visible. */
-@media (max-width: 1200px){
+@media (max-width: 1220px){
   .nav-links{
     position:absolute; top:100%; left:0; right:0; flex-direction:column; align-items:flex-start;
     background:#fff; padding:10px 28px 22px; gap:16px; border-bottom:1px solid var(--line);
