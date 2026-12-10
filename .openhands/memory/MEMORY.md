@@ -1,52 +1,217 @@
 # Project Memory — Straight Flush Plumbing Intelligence HQ
 
-## Repository identity (verified 2026-10-12)
-- **Production repo:** `straightflushplumbing03/-Up2datewebsiteseo` (public, default branch `main`).
-  - NOT a TypeScript project despite `.agents/skills/-Up2datewebsiteseo/SKILL.md` claiming so — that skill was auto-generated and is wrong. The site is **static HTML/CSS/JS, no build step**.
-  - Deploy: **GitHub Pages** legacy build from `main` `/`, custom domain via `CNAME` = `straightflushplumbingoc.com`, fronted by Cloudflare. Repo also has `has_pages: true`.
-  - The workspace clone lives at `/workspace/project/-Up2datewebsiteseo` (same name as repo).
-- Other same-owner repos (`Uptodatestraightflushwebsite`, `WebsiteMasterFile`, `Up2dateseowebsite`, etc.) are **not** production; do not deploy there.
+Injected-at-startup index. Keep it small (~6 KB): fold only durable, high-value
+facts here and push detail into the dated log files, read on demand.
+Detail archive: `2026-10-15-detail.md`, `2026-10-16.md`, `2026-10-12.md`,
+`2026-10-13.md`, `2026-11-06.md`.
 
-## Intelligence system
-- Pre-existing `growth-engine/` knowledge base (created 2026-10-09). Read order is in `growth-engine/README.md`.
-- Intelligence HQ = two OpenHands Cloud automations (prompt preset, `repos` = the repo):
-  - `SFPL Intelligence HQ Daily 6 AM` — id `5dc89b41-6880-40e6-950c-14a635f7bd62`, `0 6 * * *`, America/Los_Angeles.
-  - `SFPL Intelligence HQ Weekly Review` — id `0582d219-de15-42c2-83b5-4bc92995edce`, `0 6 * * 1`, America/Los_Angeles.
-  - Canonical prompts: `growth-engine/automations/intelligence-hq-{daily,weekly}.prompt.md` (keep in sync with live definitions).
-- Superseded Automation A (`4c5213f7-080c-4edd-97a2-30962419bd14`, same 06:00 slot) was **disabled** 2026-10-12.
+## GEO Intelligence Lab (`geo-lab/`, PR #140)
+- **A separate Next.js 16 app** (App Router, TS, Tailwind v4, `node:sqlite`) — NOT part of
+  the static site, does not deploy with it. Run from `geo-lab/`: `npm run seed`, `npm test`
+  (34 tests, real DB + real crawl, no mocks), `npx tsc --noEmit`, `npm run build`. Serves 12000.
+- **Cannot run on Cloudflare Pages / Vercel / Render free** (no persistent filesystem — Render
+  free docs: "local SQLite databases … are lost"; its free Postgres "expire[s] 30 days after
+  creation"). **Free options that DO fit:** Oracle Cloud Always Free (real VM + block volume,
+  but idle instances are reclaimed if 95th-pct CPU *and* network stay <20% over 7 days) or GCP
+  `e2-micro` + 30 GB disk (us-west1/us-central1/us-east1). **Simplest: no server at all** —
+  standard GitHub runners are free for public repos; run `npm run job` (headless, same
+  orchestrator as the HTTP route) on cron. Fly.io is NOT free (~$5/mo; "$1 of free credit …
+  lasts for 7 days").
+- **The lab crawls the checkout it lives in.** `REPO_ROOT = process.cwd()/..`, so deploying
+  `geo-lab/` alone makes the crawler walk its own parent dir and report a confident, wrong
+  answer (observed 51 pages / 0% consistency vs the real 153 / 100%). Deploy the **whole repo**;
+  `GEO_LAB_SITE_DIR` overrides, and `crawlRepo()` now throws rather than guess. **Verify a
+  deploy by running it from an isolated copy** — this class of bug exits 0 and looks healthy.
+  Also: `npm ci --omit=dev` breaks both the build and the daily job (tailwind/postcss/tsx are
+  devDeps).
+- **The lab DB is a credential store, not data — never commit it.** It holds the owner's scrypt
+  password hash + live session tokens, and this repo is **public**. `.gitignore` must cover
+  `data/geo-lab.db` *and* the `-wal`/`-shm`/`-journal` sidecars (a plain `data/*.db` rule misses
+  them). Three tests enforce this; each was negative-tested.
+- Autonomy is an **external scheduler** — `.github/workflows/geo-lab-daily.yml` cron 06:00 PT
+  POSTs `/api/run` with `GEO_LAB_RUN_TOKEN`; no session needed. `geo-lab.yml` gates PRs.
+- Publishing goes through `engine/publishing.ts` only: snapshot → validate → **branch + PR**,
+  never `main`, never merged. Locked facts (identity/NAP/pricing/warranty/licensing) are
+  rejected mechanically; a test asserts a phone change fails.
+- Honesty invariants mirrored from the growth engine: unreachable = `inconclusive` (never 0);
+  `ai_platform`/`conventional_proxy`/`manual` never mixed; mention≠recommend≠cite.
+- **Defects found by the tests** (2026-11-06): opportunity count double-counted dedupes;
+  entity consistency summed ALL history instead of the latest check; removed sections were
+  left orphaned. **Lesson: an aggregate over an append-only history table is usually the wrong
+  measurement — ask "latest snapshot or all-time?" first.**
+- Login lockout: 8 fails/15 min per email, counters in `schema_meta`. Clear with
+  `DELETE FROM schema_meta WHERE key LIKE 'login_fail:%'`.
+- Owner-side to finish: deploy to a Node host, set `GEO_LAB_RUN_TOKEN` + repo secrets
+  `GEO_LAB_URL`/`GEO_LAB_RUN_TOKEN`, connect GSC/GA4/GBP/Bing, add an `AIza…` Gemini key.
 
-## OpenHands automation API gotchas (learned)
-- Host: `https://app.all-hands.dev`, auth `Authorization: Bearer $OPENHANDS_API_KEY`.
-- `GET /api/automation/v1?limit=N` returns `{"automations":[...], "total":N}`.
-- `GET /api/automation/v1/{id}/runs` returns `{"runs":[...]}`.
-- Create via `POST /api/automation/v1/preset/prompt` with `{name, prompt, trigger:{type:cron,schedule,timezone}, repos:[...], timeout}` → HTTP 201.
-- PATCH `{enabled:false}` disables (returns `state: INACTIVE`).
-- Timezone is honored and echoed back in `trigger.timezone`.
-- **`timeout` is hard-capped at 1800 s** (30 min) — 3600 → HTTP 422. Do not try to raise it; control run length via the prompt instead.
-- **`next_run_at` is NOT returned** by this API version. Prove scheduling with `enabled` + `trigger` + `last_triggered_at`.
-- The repo connection lives in `preset_metadata.repos` (a list of `{url:...}`).
+## Repository identity
+- **Production repo:** `straightflushplumbing03/-Up2datewebsiteseo` (public, `main`).
+  Static HTML/CSS/JS, **no build step**; the committed `.html` files ARE the site.
+  `.agents/skills/.../SKILL.md` wrongly calls it TypeScript — ignore that skill.
+- Deploy: GitHub Pages (legacy build from `main` `/`) via `CNAME`
+  `straightflushplumbingoc.com`, **fronted by Cloudflare** (which applies `_headers`;
+  Pages ignores it). No `wrangler`/Workers config — do not call it Workers-deployed.
+- Other same-owner repos (`Uptodatestraightflushwebsite`, `WebsiteMasterFile`, ...) are
+  **not** production.
+- Workspace clone: `/workspace/project/-Up2datewebsiteseo`. The sandbox may start with an
+  empty git repo — restore with `git remote add origin ... && git fetch origin main &&
+  git checkout -B main origin/main` (move `.openhands/` aside first if it collides).
 
-## Run-budget rule for these automations (ISSUE-006)
-An agent-driven research run will happily consume the whole 1800 s exploring
-search engines and never persist. Prompts MUST carry an explicit time budget
-(~40% research / 60% write+commit), a single allowed search provider, and a
-"stop researching and commit when near budget" instruction. A committed short
-report beats a rich lost one.
+## Live automations (inventory archived in `2026-10-16.md`)
+- Exactly **ONE enabled content automation**: `SFPL AI Headquarters Daily`, id
+  `1485d659-8663-4776-a507-db0fefed8483`, cron `0 6 * * 1,3,5` (Mon/Wed/Fri 06:00 PT).
+  Plus Retry Watchdog `b946624c-...` (dispatch-only) and System Supervisor `c1b547c8-...`
+  (Tue/Sat 07:00 PT). Check before enabling anything.
+- **Editing the blueprint does NOT change the running job** — OpenHands stores a copy at
+  creation. Deploy with `python3 ai-headquarters-blueprint/build_payload.py --deploy`; the cron
+  constants live in `build_payload.py`, NOT the markdown. Guarded by
+  `growth-engine/tests/test_automation_deploy_contract.py`.
+- `growth-engine/automations/*.prompt.md` document **retired** automations; editing them does nothing.
+- Change the schedule with `PATCH /api/automation/v1/{id}` and **only** `trigger`; a UI form
+  edit does NOT change the live job.
 
-## GitHub API note
-`github_update_pull_request` (MCP) can return **403 "Resource not accessible by
-personal access token"** on this repo, while `curl -X PATCH ... -H "Authorization:
-Bearer $GITHUB_TOKEN"` works (200). Use curl for PR title/body edits.
+## OpenHands automation API gotchas
+- Host `https://app.all-hands.dev`, `Authorization: Bearer $OPENHANDS_API_KEY`.
+- List: `GET /api/automation/v1` -> key **`automations`** (not `items`). Runs:
+  `GET /api/automation/v1/{id}/runs` -> key `runs`.
+- `timeout` is **hard-capped at 1800 s** (3600 -> HTTP 422). Control run length via the prompt.
+- **Enforced ceiling is start + ~1920 s (~32 min)**, not 1800. Budget ~30 usable minutes.
+- `PATCH` **does** accept `prompt` (endpoint table is misleading) — update presets in place.
+- Repo attachments live in **`preset_metadata.repos`**; the list endpoint omits `repos`
+  entirely, so read the single-job GET to verify attachments.
+- `next_run_at` is NOT returned; prove scheduling with `enabled` + `trigger` + `last_triggered_at`.
+- **Secrets inject only into a command whose TEXT names the key.** A bare
+  `python3 scripts/daily_measure.py` sees no `Tavily_api_key` and records a false BLOCKED.
+  Name it: `export Tavily_api_key="${Tavily_api_key}" && python3 ...`. Same for
+  `GEMINI_API_KEY` / `Perplexity_api_key`. Names are case-sensitive as the user typed them.
+- MCP `github_update_pull_request` can 403 on this repo; `curl -X PATCH` with
+  `$GITHUB_TOKEN` works.
+- **The automation runs as the OWNER's GitHub account `straightflushplumbing03`** — the repo's
+  only collaborator. So a review request to that account is rejected
+  (`422 Review cannot be requested from pull request author`), and branch protection cannot
+  enforce "a different account approved" until a second collaborator is added. The merge gate is
+  currently the agent's instruction + the owner's manual merge. See the README checklist.
 
-## Environment quirks
-- **Brave Search** (`search.brave.com/search?q=`) works with a normal browser UA for conventional-proxy research, but rate-limits with **HTTP 429** after ~7-8 rapid queries. Pace queries. Bing/DDG HTML are unreliable here.
-- Google Search Central docs (`developers.google.com/search/...`) fetch fine (200) — usable as primary sources.
-- No GSC/GA4/GBP credentials in this environment. Record as a blocker, never as zero.
-- Current date in this environment is 2026-10; use `date -u` to confirm before dating reports.
+## Run-budget rule (ISSUE-006 / ISSUE-009)
+- **The expensive part is deciding how to measure, not measuring.** Two runs died at ~1950 s
+  producing nothing. Fix: `scripts/daily_measure.py` — a deterministic pre-stage (~5 s + sweep)
+  writing `growth-engine/data/daily_context.json`, made step 1 of the prompt. After it: 947 s / 720 s.
+- Keep an explicit phase budget, a 22-min checkpoint that stops analysis and writes the report, and
+  the order **report > commit > measurement > new work**.
+- `"Timed out: Sandbox not available"` is a **budget overrun**, not a provisioning failure.
+  Discriminate by **elapsed time, not the error string**: `FAILED` + `>= ~1500 s` -> fix the prompt,
+  do NOT retry. Far below ceiling + no conversation -> retry once.
+  Helper: `python3 growth-engine/tests/classify_automation_run.py <runs.json>`.
+
+## AI visibility measurement
+- **Primary AI surface: Gemini Search API** — `growth-engine/gemini_search_client.py`, CLI
+  `scripts/gemini_visibility.py`, key `GEMINI_API_KEY`. `google_search` grounding gives a real
+  web-grounded answer + citations. Records `test_type: ai_platform`, `platform: gemini_search`.
+- **Gemini grounding is NOT on the free tier for the 3.x family.** `gemini-2.5-flash` is retired for
+  new keys (404), so a post-2.5 key can only reach 3.x and **every grounded call 429s** while the
+  model quota is barely used. Discriminator: 429 on grounded calls + 200 on `models.list`/ungrounded
+  generate + low model quota = **grounding entitlement, not exhaustion**. The daily reset won't help.
+  Fix = billing (Tier 1 = 5,000 free grounded req/mo) or a grounding-eligible key.
+- **Labelled Gemma fallback (ISSUE-032, PR #67):** when every Gemini model refuses grounding,
+  a Google-Search-grounded `gemma-*` model answers on the same key/same Search index — free.
+  Rows carry `engine` + `fallback_from`; `note` says it is NOT the Gemini/AI-Overviews surface.
+  A pinned model disables it; `--no-fallback` disables it. Never make the substitution silent.
+- **Other free AI routes are dead ends from this egress IP:** Google AI Overviews → CAPTCHA;
+  Bing Copilot → "unavailable" headless; DDG AI Chat → JS challenge; OpenRouter free models
+  → no web search; Groq/Cerebras/Mistral/etc → no grounding on free tiers.
+- **Conventional-search proxy: Tavily** — `growth-engine/tavily_search.py`, stdlib only.
+  `POST https://api.tavily.com/search`, `Authorization: Bearer tvly-...`. Recorded
+  `test_type: conventional_proxy` — **never** as an AI-platform result.
+- **Perplexity is optional/paid** (metered, no free tier) — `ai_agent_client.py` +
+  `scripts/perplexity_agent.py`. Do not enable by default.
+- **Honesty invariants (do not break):** a failed call is `inconclusive`, never `absent`/zero;
+  a ranked list never returns `recommended`; keys are never printed or committed.
+
+## Confirmed business facts
+- Name exactly **"Straight Flush Plumbing & Leak Detection"**. `SF_NAMES` matches
+  `straight flush plumbing` / `straightflushplumbing`; bare "straight flush" is deliberately
+  NOT matched (poker hand; "Straight Flush Rooter of Ohio").
+- NAP: `(949) 374-6524` / `+19493746524`; `78 Cameray Heights, Laguna Niguel, CA 92677`.
+- Owner/lead tech: Lance Badgwell. Slogan: "Always A Safe Bet."
+
+## Entity consolidation (owned duplicates)
+- Owner-confirmed owned hosts (registry `DUPLICATE_HOSTS` in
+  `scripts/entity_consistency_check.py`): `straight-flush-plumbing-7fb7cf71.base44.app`,
+  `straightflushplumb8.wixsite.com`, `flush-pro-flow.base44.app`.
+- `straight-flush-plumbing-7fb7cf71.base44.app` is a **live indexable duplicate** (48 URLs,
+  self-canonical, no links to the real site); its JSON-LD `@id` points at
+  `https://flush-pro-flow.base44.app/#business` (404) — a dangling reference.
+  Full detail: `growth-engine/ENTITY_CONSOLIDATION_PLAN.md`.
+- Regression: `python3 scripts/entity_consistency_check.py --run` -> exit 1 while any duplicate
+  is indexable.
+- **NEVER add `sameAs` from the real site to a duplicate** — it asserts "this is also me" and
+  strengthens the stale association. Consolidation = removal, not linkage.
+- Editing external properties is **Level 3 / owner-only**. Agents report, never touch.
+
+## Indexing / noindex (verified 2026-10-25, detail in `2026-10-25.md`)
+- The **58 root-level `.html` files are intentional `noindex, nofollow` stubs** (PR #10); each
+  canonicalizes to its real page under `services/|cities/|academy/|guides/|insurance/`, which are
+  indexable + self-canonical + in sitemap. **An owner reporting "page X is noindex" is almost
+  always seeing the stub** — check the subdir twin first. 148 files = 89 indexable (= sitemap set
+  exactly) + 59 noindex. Only indexable orphan was `guides/index.html` (fixed, PR #83).
+- **`refresh_sitemap.py` rewrites every `<lastmod>`** from each file's last commit date; on a
+  shallow clone it churns ~108 lines with no page change. Revert it unless the URL set changed.
+- Legacy root URLs return `200 + noindex`, not a redirect; the SEO-correct fix is a **301 at the
+  Cloudflare edge** (GitHub Pages can't emit file redirects). Owner-side.
 
 ## Conventions that matter
-- Never commit to `main`; branch + PR only. Never merge own PR.
-- Research/report branches: `intelligence-hq/daily-<date>`; site-change branches: `intelligence-hq/site-<date>-<slug>`.
-- Knowledge persistence: append to `data/*.jsonl`, add dated report files, never delete history.
-- Tests: `python3 growth-engine/tests/validate_knowledge_base.py` (must pass), `bash growth-engine/tests/crawler_access_check.sh`.
-- ISSUE-001 (Cloudflare under-attack mode blocking crawlers) was resolved 2026-10-11; `crawler_access_check.sh` is the regression test.
+- **GitHub token in this environment is scoped to git push + PR create only.**
+  `PATCH /pulls/{n}` (edit body/title) and `POST /issues/{n}/comments` return
+  `403 Resource not accessible by personal access token`; the secondary
+  `GITHUB_PERSONAL_ACCESS_TOKEN` returns `401 Bad credentials`. So an agent can
+  push a branch and open a PR but **cannot edit the PR description or comment**.
+  Put everything needed in the initial PR body; if a change needs an explanation
+  the owner must be told in chat. **Draft gotcha:** a PR opened via the tool can
+  land as a **draft** (unmergeable). Flip it with GraphQL
+  `markPullRequestReadyForReview(pullRequestId: <node_id>)`; the REST
+  `PATCH {"draft": false}` returns 200 but silently does nothing.
+- **Google tag:** the ID lives once in `scripts/csp_policy.py` (`MEASUREMENT_ID`);
+  the meta CSP allows the inline `gtag()` bootstrap by a **SHA-256 hash of the snippet**,
+  so changing the ID needs the hash regenerated (`add_security_meta.py`) or the tag loads
+  and records nothing (ISSUE-028/030). ONE tag per page — a new ID is a **replace**.
+  Verify with Chromium `--log-net-log` + grep `gtag/js?id=<ID>`. Current: `G-DFS6B1LV4P`.
+- Never commit to `main`; branch + PR only. **Never merge any PR — open it, request review, hand
+  the merge to the owner.** No low-risk exception; review is required before merge.
+- Branches: research `intelligence-hq/daily-<date>`; site changes `intelligence-hq/site-<date>-<slug>`.
+- Knowledge persistence: append to `data/*.jsonl`, add dated reports, never delete history.
+  `MEMORY.md` is edited in place (not appended).
+- **Concurrent sessions mutate this repo** (owner merges within minutes): `git fetch` and check
+  for newer `main`/open PRs before repo work; rebase before push; one PR per day.
+- **CI:** `.github/workflows/verify.yml` runs `unittest discover`, `validate_knowledge_base.py`,
+  `seo_audit.py` and the sitemap URL-set invariant on every PR/push (stdlib-only, `fetch-depth: 0`).
+  `geo-lab.yml` additionally gates `geo-lab/**`. Check the PR's run — it is the only "green" not
+  authored by the change author. `crawler_access_check.sh` is still manual-only.
+- **Never run `scripts/gen_*.py` site-wide** — they revert per-page JSON-LD and unique city meta
+  (4->1 JSON-LD blocks, 585 lines deleted). Edit `.html` directly. `write_page()` now guards it.
+- Root-level `.html` files are `noindex` stubs; indexable pages live in subdirectories.
+- **The git token ROTATES during a session.** A push hangs on a password prompt because
+  `.git/config` holds the *previous* `ghu_…` token while `$GITHUB_TOKEN` has moved on. Happened
+  twice in one day. Fix: `git remote set-url origin "https://${GITHUB_TOKEN}@github.com/OWNER/REPO.git"`.
+  If a push ever hangs, that is the cause — do not wait for the timeout.
+- **geo-lab is essentially complete** (audited against spec §22, 2026-11-07). Notifications (§16)
+  was the last gap and is now built. **`/api/reports` + `/api/entity` return 405 by design** —
+  POST-only actions, not missing GETs. Do not "fix" them.
+- Search-provider reality on this egress IP: Brave -> 429, DDG HTML -> 202; Tavily is the
+  reliable path (DDG Lite is the only parseable scraper fallback).
+- No GSC/GA4/GBP credentials here — record as a blocker, never as zero.
+- Secrets: never in a repo file, report, or commit. If a user pastes a key in chat, tell them to
+  rotate it.
+- Merge/conflict-marker hazards (a check that passes when it should fail; `^` regex without
+  `re.M`; append-only union is wrong for `MEMORY.md`) — detail in `2026-10-15-detail.md`.
+
+## System supervisor (HQ-S) — measurement defects (ISSUE-031, fixed 2026-10-19)
+- `scripts/system_supervisor.py` had two false FAILs, one blind PASS, one missing check. Fixed:
+  `self_merges` reads the single-PR endpoint (the list endpoint omits `merged_by`) and reports
+  **UNMEASURED/BLOCKED** with one collaborator; `change_volume` counts unique paths, not numstat
+  rows (`len(set(paths))`), new pages via `--diff-filter=A`, `MAX_CHANGED_FILES` 120->200;
+  `unexpected_branches` treats a merged-PR head as explained (`?state=all`); `ai_visibility_blind`
+  added (FAIL when 0 `test_type: ai_platform` rows or newest >14 d).
+- **Verify a check against real data, not the code's intent.** The 2026-10-17 report "passed"
+  self_merges while every merge was a self-merge. A check that cannot fail is worse than none.
+- Remaining owner-level FAILs (not code): daily job disabled (2026-10-16T06:25Z); GEMINI_API_KEY
+  429 so the AI surface is UNMEASURED. Detail archived in `2026-10-16.md`.

@@ -1,4 +1,4 @@
-# Service Areas | Leak Detection & Plumbing Across Orange County
+# Service Areas | Leak Detection Across Orange County
 
 > AI-readable Markdown mirror of the canonical HTML page: https://straightflushplumbingoc.com/service-areas.html
 > Section: Service areas
@@ -18,6 +18,13 @@ Every Orange County community has its own mix of slab types, home ages, and soil
  [Ask About Your Area](https://straightflushplumbingoc.com//contact.html)
 
 
+
+
+
+ Where we work
+
+
+## Browse by city
 
 
 

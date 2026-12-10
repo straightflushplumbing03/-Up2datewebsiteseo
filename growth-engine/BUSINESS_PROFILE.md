@@ -21,7 +21,7 @@ requires owner confirmation is marked **UNVERIFIED — owner input required**.
 | Slogan | Always A Safe Bet | `index.html` JSON-LD `slogan`; `llms.txt` | 2026-10-09 | high |
 | Canonical website | https://straightflushplumbingoc.com/ | `CNAME`; `sitemap.xml`; `index.html` JSON-LD `url` | 2026-10-09 | high |
 | Phone | (949) 374-6524 / `+1-949-374-6524` | `index.html` JSON-LD `telephone`; site-wide footer | 2026-10-09 | high |
-| Email | straightflushplumbing03@gmail.com | `index.html` JSON-LD `email`; `llms.txt` | 2026-10-09 | high |
+| Email | lance@straightflushplumbingoc.com (Cloudflare Email Routing forwards to the owner Gmail; replaced the Gmail address site-wide 2026-10-23) | `index.html` JSON-LD `email`; `llms.txt`; every footer | 2026-10-23 | high |
 | Founded | 2019 | `index.html` JSON-LD `foundingDate`; `llms.txt` | 2026-10-09 | high |
 | Owner / lead technician | Lance (owner-operator; answers the phone directly) | `index.html` JSON-LD `founder`; `llms.txt` | 2026-10-09 | high |
 | Business model | Owner-operated residential plumbing | `llms.txt`; About page | 2026-10-09 | high |
@@ -32,7 +32,8 @@ requires owner confirmation is marked **UNVERIFIED — owner input required**.
 |---|---|---|---|---|
 | Street address | 78 Cameray Heights, Laguna Niguel, CA 92677, US | `index.html` JSON-LD `address`; site-wide footer | 2026-10-09 | high (as published) |
 | Published as | Address, not marked as a service-area business | `index.html` JSON-LD (no `serviceArea` type flag) | 2026-10-09 | medium |
-| Google Maps link | https://share.google/WcJBYE3uu5FsppBTR | `index.html` JSON-LD `sameAs` | 2026-10-09 | medium |
+| Google Maps link | https://www.google.com/maps?cid=11131824499170004290 (CID from owner-supplied link, 2026-10-23; profile name on Google corrected by owner 2026-10-23 to "Straight Flush Plumbing & Leak Detection", matching the site; earlier name had keyword stuffing) | `index.html` + about profile JSON-LD `hasMap`/`sameAs` | 2026-10-23 | high |
+| Google review link | https://share.google/sb14Anzgtd7hriV9u | "Read Google Reviews" buttons | 2026-10-09 | medium |
 | Yelp | https://www.yelp.com/biz/straight-flush-plumbing-and-leak-detection-laguna-niguel-3 | `index.html` JSON-LD `sameAs` | 2026-10-09 | medium |
 
 > Note: phone, email and address are **consistent across the repo** as of
@@ -43,9 +44,9 @@ requires owner confirmation is marked **UNVERIFIED — owner input required**.
 
 | Field | Value | Source | Verified | Confidence |
 |---|---|---|---|---|
-| Mon–Fri | 08:00–19:00 | `index.html` JSON-LD `openingHoursSpecification` | 2026-10-09 | high |
-| Saturday | 09:00–18:00 | `index.html` JSON-LD `openingHoursSpecification` | 2026-10-09 | high |
-| Sunday | Closed; 24/7 for emergency calls | `index.html` JSON-LD `description`; `llms.txt` | 2026-10-09 | high |
+| Mon–Fri | 08:00–19:00 | Owner (Lance), confirmed in chat; matches Yelp | 2026-11-04 | high |
+| Saturday | 09:00–18:00 | Owner (Lance), confirmed in chat; matches Yelp | 2026-11-04 | high |
+| Sunday | 09:00–18:00; 24/7 for emergency calls | Owner (Lance), confirmed in chat; matches Yelp (was "closed" before 2026-11-04) | 2026-11-04 | high |
 
 ## Credentials
 
@@ -63,14 +64,20 @@ requires owner confirmation is marked **UNVERIFIED — owner input required**.
 
 | Field | Value | Source | Verified | Confidence |
 |---|---|---|---|---|
-| Google rating | 5.0 / 5 | `llms.txt` | 2026-10-09 | **medium — on-site claim, not independently verified** |
-| Yelp rating | 4.8 / 5, 74+ reviews | `index.html` JSON-LD `aggregateRating`; `llms.txt` | 2026-10-09 | **medium — self-reported** |
-| Reviews markup | `aggregateRating` + `review` present on `index.html` | `index.html` JSON-LD | 2026-10-09 | high |
+| Google rating | 5.0 / 5 | `llms.txt`; site-wide footer badge ("5/5 on Google") | 2026-10-09 | **medium — on-site claim, not independently verified** |
+| Yelp rating | 4.8 / 5, 74+ reviews | `index.html` `#reviews` section; `llms.txt` | 2026-10-09 | **medium — self-reported** |
+| Reviews markup | **None** — `aggregateRating` + `review` were removed from `index.html` JSON-LD 2026-10-15 (ISSUE-002) | `index.html` JSON-LD | 2026-10-25 | high |
 
 > Self-reported review counts must be kept in sync with the actual profiles.
 > Google's structured-data policy discourages self-serving `aggregateRating`
-> on `LocalBusiness` when the ratings are not independently verifiable. Flagged
-> in `KNOWN_ISSUES.md` — verify against the live profiles before changing.
+> on `LocalBusiness` when the ratings are not independently verifiable, so the
+> rating markup stays **removed** (ISSUE-002). On-page ratings remain
+> human-visible trust content.
+> **2026-10-25 (ISSUE-033):** the combined `74+ Reviews [Google] · [Yelp]` label
+> on `contact.html` was replaced with a count-free "Read our reviews" because the
+> live counts are not verifiable from this host and no owner-confirmed count is
+> recorded. Re-add a **platform-labelled** figure only after the owner confirms
+> the live Google and Yelp numbers.
 
 ## Areas served (published, 21 cities)
 

@@ -1,4 +1,4 @@
-# Contact Straight Flush Plumbing & Leak Detection | Schedule Service
+# Contact Straight Flush Plumbing | Schedule Service
 
 > AI-readable Markdown mirror of the canonical HTML page: https://straightflushplumbingoc.com/contact.html
 > Section: Company
@@ -15,6 +15,7 @@
 
 Call, save our number, or send the details below and we'll get back to you with next steps — no pressure, no obligation. Lance answers the phone.
 
+ [Send the Details ↓](#request)[Call (949) 374-6524](tel:+19493746524)
 
 
 
@@ -30,12 +31,13 @@ Call, save our number, or send the details below and we'll get back to you with 
 
 
 
+ Full name (required)
+ Phone number (required)
 
-
-
-
-
-
+ City
+ Email (optional)
+ How did you hear about us? (optional) How did you hear about us? Google search Google Maps ChatGPT or another AI assistant Yelp Nextdoor Friend or neighbor Other
+ What are you noticing?
  Send Request
 
 
@@ -61,7 +63,7 @@ Scan to add Straight Flush Plumbing straight to your contacts — one less thing
 
 
 
-**Email**[straightflushplumbing03@gmail.com](mailto:straightflushplumbing03@gmail.com)
+**Email**[lance@straightflushplumbingoc.com](mailto:lance@straightflushplumbingoc.com)
 
 
  ●
@@ -71,7 +73,7 @@ Scan to add Straight Flush Plumbing straight to your contacts — one less thing
 
  ★
 
-**74+ Reviews**[Google](https://share.google/WcJBYE3uu5FsppBTR) · [Yelp](https://www.yelp.com/biz/straight-flush-plumbing-and-leak-detection-laguna-niguel-3)
+**Read our reviews**[Google](https://share.google/sb14Anzgtd7hriV9u) · [Yelp](https://www.yelp.com/biz/straight-flush-plumbing-and-leak-detection-laguna-niguel-3)
 
 
 
@@ -107,7 +109,7 @@ Laguna Niguel and communities throughout South and Central Orange County — see
  Do you handle emergency calls? +
 
 
-Yes. Outside regular hours (Mon–Fri 8am–7pm, Sat 9am–6pm, closed Sunday), the phone is answered 24/7 for emergency calls such as burst pipes, active leaks, and water heater failures.
+Yes. Outside regular hours (Mon–Fri 8am–7pm, Sat–Sun 9am–6pm), the phone is answered 24/7 for emergency calls such as burst pipes, active leaks, and water heater failures.
 
 
 

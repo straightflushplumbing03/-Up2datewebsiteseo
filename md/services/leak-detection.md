@@ -1,4 +1,4 @@
-# Leak Detection Services | Acoustic, Electronic & Thermal | Orange County
+# Leak Detection in South Orange County | Acoustic & Thermal
 
 > AI-readable Markdown mirror of the canonical HTML page: https://straightflushplumbingoc.com/services/leak-detection.html
 > Section: Services
@@ -14,6 +14,10 @@
 
 
 Hidden leaks waste water and damage homes. Straight Flush finds them with acoustic, electronic, and thermal diagnostics — owner-operated in Laguna Niguel, where Lance answers the phone and we diagnose before recommending repair or repipe.
+
+
+
+Need leak detection in Aliso Viejo, Laguna Hills, San Juan Capistrano or elsewhere in South Orange County? Straight Flush Plumbing & Leak Detection is an owner-operated plumber based in Laguna Niguel. We pinpoint the leak first, then talk through spot repair, reroute or repipe. Call [(949) 374-6524](tel:+19493746524).
 
  [Schedule Leak Detection](https://straightflushplumbingoc.com/contact.html)
 
@@ -117,41 +121,46 @@ Sensor-based tracing follows the exact path of a pipe, narrowing down the access
 
  01
 
-#### Consultation
+### Consultation
 
 We discuss your symptoms and history with the property.
 
 
  02
 
-#### Visual Inspection
+### Visual Inspection
 
 We check all accessible plumbing and fixtures first.
 
 
  03
 
-#### Pressure Testing
+### Pressure Testing
 
 Isolating which line and zone is involved.
 
 
  04
 
-#### Technology Locating
+### Technology Locating
 
 Acoustic, thermal, or electronic tools pinpoint the source.
 
 
  05
 
-#### Findings & Options
+### Findings & Options
 
 We explain what we found and your realistic options.
 
 
 
 
+
+
+ From the blog
+
+[Why plumbing quotes vary so much](https://straightflushplumbingoc.com/academy/why-two-plumbers-give-different-quotes.html) · [How long slab leak repair takes](https://straightflushplumbingoc.com/academy/how-long-does-slab-leak-repair-take.html)
 
 
 
@@ -204,10 +213,14 @@ Understanding your options once the leak is found.
 
 
 
-The factors that affect the price of finding a hidden leak.
+Most homes: $365 to $525. What moves the price, and when insurance reimburses it.
 
  [See the cost guide →](https://straightflushplumbingoc.com/guides/leak-detection-cost.html)
 
+
+
+
+Local details: [hidden water leak detection in Laguna Niguel](https://straightflushplumbingoc.com/services/leak-detection-laguna-niguel.html), [leak detection in Dana Point](https://straightflushplumbingoc.com/services/leak-detection-dana-point.html), [leak detection in San Clemente](https://straightflushplumbingoc.com/services/leak-detection-san-clemente.html), [leak detection in Mission Viejo](https://straightflushplumbingoc.com/services/leak-detection-mission-viejo.html), [leak detection in Laguna Beach](https://straightflushplumbingoc.com/services/leak-detection-laguna-beach.html), [leak detection in San Juan Capistrano](https://straightflushplumbingoc.com/services/leak-detection-san-juan-capistrano.html), [leak detection in Laguna Hills](https://straightflushplumbingoc.com/services/leak-detection-laguna-hills.html), [leak detection in Ladera Ranch](https://straightflushplumbingoc.com/services/leak-detection-ladera-ranch.html), [leak detection in Rancho Santa Margarita](https://straightflushplumbingoc.com/services/leak-detection-rancho-santa-margarita.html), [leak detection in Lake Forest](https://straightflushplumbingoc.com/services/leak-detection-lake-forest.html) and [leak detection in Laguna Woods](https://straightflushplumbingoc.com/services/leak-detection-laguna-woods.html). We also do leak detection in [Aliso Viejo](https://straightflushplumbingoc.com/services/leak-detection-aliso-viejo.html).
 
 
 
@@ -220,6 +233,14 @@ The factors that affect the price of finding a hidden leak.
 
 
 ## Common questions
+
+
+
+ How can I tell if I have a hidden leak before calling anyone? +
+
+
+Use your water meter. Turn off every faucet, appliance and irrigation zone, note the meter reading, and check it again after 30 minutes without using any water. If it moved, water is leaving the system somewhere. Next, close the shutoff valve behind each toilet and check again, because a worn flapper is a common cause. If the meter still moves, close the main valve where the line enters the house: if the meter stops, the leak is inside the home, possibly under the slab; if it keeps moving, the leak is more likely on the line between the meter and the house. That result is exactly what leak detection then pinpoints. Our [water meter test guide](https://straightflushplumbingoc.com/academy/water-meter-still-moving-everything-off.html) walks through each step.
+
 
 
 
@@ -242,7 +263,7 @@ General leak detection covers leaks anywhere in the system, including walls, cei
  Will my insurance cover leak detection? +
 
 
-Coverage depends on your policy and the cause of the loss. Many policies address the resulting water damage rather than the plumbing repair itself. We document what we find so you have clear evidence for a claim, and our insurance resources cover what to ask your provider.
+If you are filing an insurance claim, insurance typically reimburses the leak detection cost. Coverage for the repair and any water damage depends on your policy and the cause of the loss, and many policies address the resulting water damage rather than the plumbing repair itself. We document what we find so you have clear findings to bring to your insurer, and our [insurance resources](https://straightflushplumbingoc.com/insurance/) cover what to ask your provider.
 
 
 
@@ -250,7 +271,7 @@ Coverage depends on your policy and the cause of the loss. Many policies address
  How much does leak detection cost? +
 
 
-Cost depends on the type of leak, how deep it sits, and how accessible the plumbing is, which is why we diagnose before quoting any repair. Lance will walk you through what to expect for your specific situation, and our leak detection cost guide explains the factors that affect price.
+For most Orange County homes, leak detection runs $365 to $525. Where you fall depends on the type of leak, how deep it sits, and how accessible the plumbing is, and we give you a clear number before we schedule the visit. Lance will walk you through what to expect for your specific situation, and our leak detection cost guide explains the factors that affect price.
 
 
 
@@ -259,6 +280,14 @@ Cost depends on the type of leak, how deep it sits, and how accessible the plumb
 
 
 Once we have located it, we explain what we found and your realistic options, including spot repair, reroute, or repipe, and why one may make more sense than another for your home. No repair is recommended before you understand the diagnosis.
+
+
+
+
+ Who does leak detection in Aliso Viejo, Laguna Hills and nearby South Orange County cities? +
+
+
+Straight Flush Plumbing & Leak Detection, an owner-operated plumber based in Laguna Niguel, does leak detection across South Orange County, including Aliso Viejo, Laguna Hills, San Juan Capistrano, Ladera Ranch, Mission Viejo, Dana Point and San Clemente. Lance answers the phone himself. We locate the leak first with acoustic, electronic and thermal equipment, before any wall, floor or concrete is opened, and we document what we find so you have clear findings to bring to your insurer. Call [(949) 374-6524](tel:+19493746524).
 
 
 

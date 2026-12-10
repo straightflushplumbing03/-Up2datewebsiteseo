@@ -1,4 +1,4 @@
-# 24-Hour Emergency Plumber in Orange County | Straight Flush Plumbing
+# 24-Hour Emergency Plumber in Orange County, CA
 
 > AI-readable Markdown mirror of the canonical HTML page: https://straightflushplumbingoc.com/services/emergency-plumbing.html
 > Section: Services
@@ -21,7 +21,7 @@ A burst pipe, slab leak, or sudden water heater failure can't wait until Monday.
 
 
 
-For emergencies, always call directly. For non-urgent service, use the form.
+For emergencies, always call directly. For non-urgent service, use the [request form on our contact page](https://straightflushplumbingoc.com/contact.html).
 
 
 
@@ -68,7 +68,7 @@ If you can hear water running constantly with everything off, feel a warm spot e
 
 
 
-Any leak you cannot control with a shutoff valve, or one causing visible water damage to walls, ceilings, or floors, is an emergency. Mold growth begins within 24–48 hours.
+Any leak you cannot control with a shutoff valve, or one causing visible water damage to walls, ceilings, or floors, is an emergency. Mold can start growing within 24–48 hours, which is why the [EPA advises drying water-damaged areas within that window](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home).
 
 
 
@@ -157,7 +157,7 @@ Take photos and video of the leak, standing water, and any visible damage before
 
 
 
-Call [(949) 374-6524](tel:+19493746524). Lance or a member of the team will walk you through the situation over the phone and dispatch immediately.
+Call [(949) 374-6524](tel:+19493746524). Lance will walk you through the situation over the phone, starting with what to shut off while you wait.
 
 
 
@@ -175,7 +175,7 @@ Call [(949) 374-6524](tel:+19493746524). Lance or a member of the team will walk
 
 
 
-Straight Flush Plumbing is owner-operated. When you call, you reach Lance directly—a working plumber with over a decade of experience in Orange County. You won't navigate a phone tree or wait for a dispatcher to relay messages.
+Straight Flush Plumbing is owner-operated. When you call, you reach Lance directly—a working plumber, not a dispatcher. You won't navigate a phone tree or wait for a dispatcher to relay messages.
 
 
 
@@ -215,12 +215,12 @@ We respond to plumbing emergencies throughout South and Central Orange County, i
 
 - [Lake Forest](https://straightflushplumbingoc.com/cities/lake-forest.html) · [Ladera Ranch](https://straightflushplumbingoc.com/cities/ladera-ranch.html) · [Rancho Santa Margarita](https://straightflushplumbingoc.com/cities/rancho-santa-margarita.html)
 
-- [San Juan Capistrano](https://straightflushplumbingoc.com/cities/san-juan-capistrano.html) · [Corona del Mar](https://straightflushplumbingoc.com/cities/newport-beach.html)
+- [San Juan Capistrano](https://straightflushplumbingoc.com/cities/san-juan-capistrano.html) · [Laguna Woods](https://straightflushplumbingoc.com/cities/laguna-woods.html)
 
 
 
 
-Not sure if we cover your area? Call and ask. If we can't come, we'll tell you who can.
+See [all 21 service areas](https://straightflushplumbingoc.com/service-areas.html), or call and ask. If we can't come, we'll tell you who can.
 
 
 
@@ -270,10 +270,14 @@ For leaks in walls, ceilings, or under floors that cannot be visually located, e
 
 
 
-After a leak is located, our team makes the repair—from spot fixes on a single pipe to complete line replacements—with the smallest access point necessary.
+After a leak is located, we make the repair—from spot fixes on a single pipe to complete line replacements—with the smallest access point necessary.
 
  [Plumbing Repair Services](https://straightflushplumbingoc.com/services/plumbing-repair.html)
 
+
+
+
+While you wait: [Emergency plumbing checklist: what to do right now](https://straightflushplumbingoc.com/academy/emergency-plumbing-checklist.html) · [Water meter still moving with everything off?](https://straightflushplumbingoc.com/academy/water-meter-still-moving-everything-off.html)
 
 
 

@@ -1,4 +1,4 @@
-# Insurance Resource Center | Water & Slab Leak Claims | Orange County
+# Insurance Resource Center | Slab Leak Claims | OC
 
 > AI-readable Markdown mirror of the canonical HTML page: https://straightflushplumbingoc.com/insurance/
 > Section: Insurance
@@ -24,7 +24,7 @@ We're not insurance agents, and coverage always depends on your specific policy 
  Start here
 
 
-## Resource library
+## What should homeowners know before filing a leak claim?
 
 
 
@@ -79,4 +79,4 @@ The right questions before you assume anything is or isn't covered.
 We provide clear diagnostic reporting you can bring straight to your insurer.
 
 
- [Schedule Now](https://straightflushplumbingoc.com/contact.html)
+ [Call (949) 374-6524](tel:+19493746524)[Schedule Online](https://straightflushplumbingoc.com/contact.html)

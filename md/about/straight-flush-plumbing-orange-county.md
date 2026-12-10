@@ -15,7 +15,7 @@
 
 Straight Flush Plumbing & Leak Detection is an owner-operated plumbing company based in Laguna Niguel, CA, serving South Orange County homes. Lance answers the phone, diagnoses first, and only recommends the repair that actually solves the problem.
 
- [Call (949) 374-6524](https://straightflushplumbingoc.com/contact.html)
+ [Call (949) 374-6524](tel:+19493746524)
 
 
 
@@ -95,7 +95,7 @@ Once we've pinpointed the leak, we walk you through the honest set of repair opt
 
 [Aliso Viejo →](https://straightflushplumbingoc.com/cities/aliso-viejo.html)
 [Costa Mesa →](https://straightflushplumbingoc.com/cities/costa-mesa.html)
-[Coto De Caza →](https://straightflushplumbingoc.com/cities/coto-de-caza.html)
+[Coto de Caza →](https://straightflushplumbingoc.com/cities/coto-de-caza.html)
 [Dana Point →](https://straightflushplumbingoc.com/cities/dana-point.html)
 [Dove Canyon →](https://straightflushplumbingoc.com/cities/dove-canyon.html)
 [Foothill Ranch →](https://straightflushplumbingoc.com/cities/foothill-ranch.html)
@@ -116,7 +116,7 @@ Once we've pinpointed the leak, we walk you through the honest set of repair opt
 [Tustin →](https://straightflushplumbingoc.com/cities/tustin.html)
 
 
-Not sure if we cover your neighborhood? " "Call [(949) 374-6524](tel:+19493746524) and ask — Lance answers the phone.
+Not sure if we cover your neighborhood? Call [(949) 374-6524](tel:+19493746524) and ask — Lance answers the phone.
 
 
 
@@ -249,7 +249,7 @@ Yes — 24/7 emergency response is available for burst pipes, urgent leaks, and 
 
 
 
-Call Lance at (949) 374-6524 — real answers, honest pricing, no call center.
+Call Lance at [(949) 374-6524](tel:+19493746524) — real answers, honest pricing, no call center.
 
 
- [Call (949) 374-6524](https://straightflushplumbingoc.com/contact.html)
+ [Call (949) 374-6524](tel:+19493746524)

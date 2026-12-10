@@ -9,11 +9,13 @@ structurally consistent with the flagship homepage.
 import os
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 
+from csp_policy import GTAG_BLOCK, meta_csp_tag  # noqa: E402  (single CSP source)
+
 PHONE_DISPLAY = "(949) 374-6524"
 PHONE_TEL = "+19493746524"
-EMAIL = "straightflushplumbing03@gmail.com"
+EMAIL = "lance@straightflushplumbingoc.com"
 ADDRESS = "78 Cameray Heights, Laguna Niguel, CA 92677"
-GOOGLE_REVIEWS_URL = "https://share.google/WcJBYE3uu5FsppBTR"
+GOOGLE_REVIEWS_URL = "https://share.google/sb14Anzgtd7hriV9u"
 YELP_REVIEWS_URL = "https://www.yelp.com/biz/straight-flush-plumbing-and-leak-detection-laguna-niguel-3"
 
 def reviews_section(prefix):
@@ -64,9 +66,11 @@ def head(title, description, canonical, prefix, schema=""):
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
+{GTAG_BLOCK}
+<script src="/assets/js/lead-events.js" defer></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://*.googleusercontent.com https://maps.google.com https://maps.gstatic.com; script-src 'self' https://cdnjs.cloudflare.com; frame-src https://www.google.com; connect-src 'self'; object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+{meta_csp_tag()}
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>{title}</title>
 <meta name="description" content="{description}">
@@ -79,6 +83,7 @@ def head(title, description, canonical, prefix, schema=""):
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://straightflushplumbingoc.com/{canonical}">
 <meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,600&amp;family=Inter:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
 <link rel="stylesheet" href="{prefix}assets/css/style.css">
 {schema}</head>
 <body>
@@ -119,7 +124,7 @@ def footer(prefix):
         </div>
       </div>
       <div>
-        <h4>Our Services</h4>
+        <h2 class="footer-h">Our Services</h2>
         <ul>
           <li><a href="{p(prefix,'services/leak-detection.html')}">Leak Detection</a></li>
           <li><a href="{p(prefix,'services/slab-leak-detection.html')}">Slab Leak Detection</a></li>
@@ -133,16 +138,16 @@ def footer(prefix):
         </ul>
       </div>
       <div>
-        <h4>Contact Us</h4>
+        <h2 class="footer-h">Contact Us</h2>
         <ul>
           <li><a href="tel:{PHONE_TEL}">{PHONE_DISPLAY}</a></li>
           <li><a href="mailto:{EMAIL}">{EMAIL}</a></li>
           <li>{ADDRESS}</li>
-          <li>Mon&ndash;Fri 8am&ndash;7pm &middot; Sat 9am&ndash;6pm<br>Sun Closed &middot; 24/7 for emergencies</li>
+          <li>Mon&ndash;Fri 8am&ndash;7pm &middot; Sat&ndash;Sun 9am&ndash;6pm<br>24/7 for emergencies</li>
         </ul>
       </div>
       <div>
-        <h4>Cities We Serve</h4>
+        <h2 class="footer-h">Cities We Serve</h2>
         <ul>
           <li><a href="{p(prefix,'cities/laguna-niguel.html')}">Laguna Niguel</a></li>
           <li><a href="{p(prefix,'cities/mission-viejo.html')}">Mission Viejo</a></li>
@@ -156,7 +161,7 @@ def footer(prefix):
         </ul>
       </div>
       <div>
-        <h4>Save Our Card</h4>
+        <h2 class="footer-h">Save Our Card</h2>
         <p style="color:var(--muted-on-ink); font-size:0.85rem; margin-bottom:14px;">Scan to save our digital business card to your phone.</p>
         <div class="footer-qr"><img src="{p(prefix,'assets/img/qr-code.png')}" alt="QR code to save Straight Flush Plumbing contact info"></div>
       </div>
@@ -238,6 +243,29 @@ def write_page(rel_path, html):
     except ImportError:
         pass
     full = os.path.join(ROOT, rel_path)
+
+    # The gen_*.py generators predate the per-page JSON-LD and meta passes that
+    # were applied directly to the committed HTML, so regenerating a page
+    # silently reverts production SEO. Measured: `gen_cities.py` alone drops
+    # 3 of 4 JSON-LD blocks per city page and overwrites the unique city
+    # titles/descriptions with the old templated ones. Refuse unless forced.
+    if os.path.exists(full) and not os.environ.get("SF_ALLOW_REGEN"):
+        with open(full, encoding="utf-8") as f:
+            existing = f.read()
+        losses = []
+        if existing.count("application/ld+json") > html.count("application/ld+json"):
+            losses.append("JSON-LD blocks")
+        if "#business" in existing and "#business" not in html:
+            losses.append("business @id (#business)")
+        if losses:
+            raise SystemExit(
+                f"\nREFUSING to overwrite {rel_path}.\n"
+                f"The regenerated output would drop: {', '.join(losses)}\n"
+                f"This generator is stale relative to the committed page. Update the\n"
+                f"generator (or edit the page directly) instead of regenerating.\n"
+                f"Set SF_ALLOW_REGEN=1 to override and write anyway.\n"
+            )
+
     os.makedirs(os.path.dirname(full), exist_ok=True)
     with open(full, "w", encoding="utf-8") as f:
         f.write(html)

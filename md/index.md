@@ -1,4 +1,4 @@
-# Straight Flush Plumbing | Leak Detection & Plumber in Orange County
+# Straight Flush Plumbing | Leak Detection in Orange County
 
 > AI-readable Markdown mirror of the canonical HTML page: https://straightflushplumbingoc.com/
 > Section: Homepage
@@ -7,13 +7,15 @@
 ---
 Family-Owned · Laguna Niguel, CA
  Orange County · Acoustic & Electronic Leak Detection
- ![](https://straightflushplumbingoc.com//assets/img/logo.jpg)
+ ![](https://straightflushplumbingoc.com//assets/img/logo-sm.jpg)
 
 
 # Don’t gamble with your pipes. *We find the leaks others miss.*
 
 
- Plumber & Leak Detection Specialist in Laguna Niguel, CA — Straight Flush Plumbing & Leak Detection
+
+Plumber & Leak Detection Specialist in Laguna Niguel, CA
+
 
 
 Straight Flush Plumbing & Leak Detection is Laguna Niguel’s owner-operated specialist where **Lance answers the phone**. We find hidden slab leaks with acoustic, electronic, and thermal diagnostics—built for South OC homes with 1970s–90s copper pipes in clay soils—so you never pay for guesswork or unnecessary demolition.
@@ -333,7 +335,7 @@ Answer a few quick questions about your home and get an instant, personalized ri
 
 
 
- ![](https://straightflushplumbingoc.com//assets/img/lance-hero.jpeg)
+ ![](https://straightflushplumbingoc.com//assets/img/lance-hero-web.jpg)
  **Lance**Owner & Lead Technician
 
 
@@ -375,35 +377,35 @@ Straight Flush Plumbing & Leak Detection was built to bring a higher standard of
 
  01
 
-#### Consultation
+### Consultation
 
 We talk through your symptoms — bills, sounds, damp spots, pressure changes.
 
 
  02
 
-#### Visual Inspection
+### Visual Inspection
 
 We inspect accessible plumbing, fixtures, and the areas you're concerned about.
 
 
  03
 
-#### Diagnostic Testing
+### Diagnostic Testing
 
 Pressure testing narrows down which line, and which zone, is involved.
 
 
  04
 
-#### Technology-Assisted Locating
+### Technology-Assisted Locating
 
 Acoustic, electronic, or thermal equipment pinpoints the exact location.
 
 
  05
 
-#### Findings & Options
+### Findings & Options
 
 We explain what we found and every reasonable path forward — no pressure.
 
@@ -482,7 +484,7 @@ Best plumber I've ever used. Installed a tankless water heater for us — clean 
 
 
  [Read All Yelp Reviews](https://www.yelp.com/biz/straight-flush-plumbing-and-leak-detection-laguna-niguel-3)
- [Read Google Reviews](https://share.google/WcJBYE3uu5FsppBTR)
+ [Read Google Reviews](https://share.google/sb14Anzgtd7hriV9u)
 
 
 
@@ -503,7 +505,7 @@ Best plumber I've ever used. Installed a tankless water heater for us — clean 
 
 
 
-Based in Laguna Niguel, we serve all of South Orange County. When you call, we're never far — and we're always on time.
+Based in Laguna Niguel, we serve South Orange County and nearby Central OC cities. When you call, we're never far — and we're always on time.
 
 
  [Laguna Niguel](https://straightflushplumbingoc.com//cities/laguna-niguel.html)
@@ -519,6 +521,14 @@ Based in Laguna Niguel, we serve all of South Orange County. When you call, we'r
  [Dove Canyon](https://straightflushplumbingoc.com//cities/dove-canyon.html)
  [Foothill Ranch](https://straightflushplumbingoc.com//cities/foothill-ranch.html)
  [Laguna Woods](https://straightflushplumbingoc.com//cities/laguna-woods.html)
+ [San Juan Capistrano](https://straightflushplumbingoc.com//cities/san-juan-capistrano.html)
+ [Ladera Ranch](https://straightflushplumbingoc.com//cities/ladera-ranch.html)
+ [Irvine](https://straightflushplumbingoc.com//cities/irvine.html)
+ [Newport Beach](https://straightflushplumbingoc.com//cities/newport-beach.html)
+ [Costa Mesa](https://straightflushplumbingoc.com//cities/costa-mesa.html)
+ [Huntington Beach](https://straightflushplumbingoc.com//cities/huntington-beach.html)
+ [Tustin](https://straightflushplumbingoc.com//cities/tustin.html)
+ [Orange](https://straightflushplumbingoc.com//cities/orange.html)
  [→ All Areas](https://straightflushplumbingoc.com//service-areas.html)
 
 
@@ -572,11 +582,11 @@ We'll respond within minutes during business hours.
 
 
 
+ Your name (required)
+ Phone number (required)
 
-
-
-
-
+ Email (optional)
+ Service needed
  Select Service Needed
  Leak Detection
  Slab Leak
@@ -586,7 +596,8 @@ We'll respond within minutes during business hours.
  General Repair
  Emergency
 
-
+ How did you hear about us? (optional) How did you hear about us? Google search Google Maps ChatGPT or another AI assistant Yelp Nextdoor Friend or neighbor Other
+ Describe your issue (optional)
  Request a Callback — It's Free
 
  [Prefer to Call? (949) 374-6524](tel:+19493746524)
@@ -734,6 +745,6 @@ Lance picks up the phone. Shows up on time. Does the job right. Charges you fair
  [Book Online →](https://straightflushplumbingoc.com//contact.html)
 
 
- 24/7 Emergency Available
+ 24-Hour Emergency Service
  Licensed & Fully Insured
  No Hidden Fees. Ever.
