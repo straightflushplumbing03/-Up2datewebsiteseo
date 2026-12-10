@@ -24,7 +24,7 @@ We're not insurance agents, and coverage always depends on your specific policy 
  Start here
 
 
-## Resource library
+## What should homeowners know before filing a leak claim?
 
 
 

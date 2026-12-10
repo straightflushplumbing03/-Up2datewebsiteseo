@@ -31,7 +31,7 @@ Repair the leak in place when it is your first leak, it is in a spot we can reac
  Side by side
 
 
-## What each option involves
+## How do you choose between repair, reroute, and repipe?
 
 
 

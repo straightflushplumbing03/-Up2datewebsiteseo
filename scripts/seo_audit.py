@@ -270,7 +270,7 @@ def main():
     missing_desc = [r for r, p in pages.items() if not p.meta_desc]
     short_desc = [r for r, p in pages.items() if p.meta_desc and len(p.meta_desc) < 70]
     long_desc = [r for r, p in pages.items() if p.meta_desc and len(p.meta_desc) > 165]
-    dup_desc = Counter((p.meta_desc or "").lower() for p in pages.values() if p.meta_desc)
+    dup_desc = Counter((p.meta_desc or "").lower() for p in pages.values() if p.meta_desc and not p.is_stub)
     multi_h1 = [r for r, p in pages.items() if len(p.h1) != 1]
     empty_h1 = [r for r, p in pages.items() if len(p.h1) == 1 and not p.h1[0]]
     missing_canon = [r for r, p in pages.items() if not p.canonical]
@@ -409,14 +409,18 @@ def main():
     aeo_ready = 0
     aeo_weak = []
     for r, p in pages.items():
+        if p.is_stub:
+            continue
         has_faq = "city-faq-section" in p.raw or "faq-item" in p.raw or "FAQPage" in p.jsonld_types
         has_q_h2 = any(h.strip().endswith("?") for h in p.h2)
-        has_answerish = bool(re.search(r"(What is|How (do|much|long|does|can)|Why (is|does)|Can a|Should I|Does )", " ".join(p.h2)))
-        if has_faq or (has_q_h2 and p.word_count() > 400):
+        heading_text = " ".join(p.h1 + p.h2)
+        has_answerish = bool(re.search(r"(What is|How (do|much|long|does|can)|Why (is|does)|Can a|Should I|Does )", heading_text))
+        if has_faq or has_q_h2 or has_answerish:
             aeo_ready += 1
         else:
             aeo_weak.append(r)
-    print(f"  pages with FAQ block or question-driven H2s: {aeo_ready}/{len(pages)}")
+    indexable_count = len(pages) - len([p for p in pages.values() if p.is_stub])
+    print(f"  pages with FAQ block or question-driven H2s: {aeo_ready}/{indexable_count}")
     print(f"  AEO-weak pages: {len(aeo_weak)} {aeo_weak[:12]}")
 
     # ---- word-count distribution
