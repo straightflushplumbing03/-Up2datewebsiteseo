@@ -2,7 +2,7 @@
 
 > AI-readable Markdown mirror of the canonical HTML page: https://straightflushplumbingoc.com/services/leak-detection.html
 > Section: Services
-> Summary: Hidden water leak detection in Laguna Niguel using acoustic, electronic and thermal methods. No unnecessary demolition. Lance answers the phone.
+> Summary: South Orange County leak detection generally ranges from $350 to $550 depending on scope and conditions. The defined $350 insurance documentation inspection includes pressure testing, acoustic listening, infrared imaging and a written report, plus estimates for smart water shutoff device installation.
 
 ---
 [Home](https://straightflushplumbingoc.com/) › Leak Detection
@@ -115,6 +115,22 @@ Sensor-based tracing follows the exact path of a pipe, narrowing down the access
  Our process
 
 
+## Leak detection pricing: $350 to $550
+
+Leak detection services generally range from $350 to $550, depending on the type and scope of testing, access, and conditions at the property. We confirm the applicable scope and price before scheduling.
+
+## Insurance documentation leak detection inspection: $350
+
+The defined insurance documentation inspection is $350. It includes a pressure test of the plumbing system, acoustic leak detection throughout accessible fixtures and plumbing locations, infrared imaging to help identify potential hidden leaks, and a detailed written report documenting the findings.
+
+If your insurance company provided a checklist, send it before the appointment so the requested items can be reviewed and the inspection scope confirmed. The report can be emailed to the homeowner, to the homeowner and insurer, or directly to the insurer as directed. Insurance coverage and reimbursement depend on the policy and insurer; a report does not guarantee claim approval.
+
+## Automatic water leak detection and shutoff device installation
+
+Straight Flush can evaluate the main water shutoff location and provide an installation estimate for a compatible automatic leak detection and shutoff device. Moen Flo Smart Water Monitor & Shutoff is one option homeowners may consider. The estimate depends on the selected device, existing shutoff and piping configuration, and access. Homeowners may purchase the device themselves, or discuss having Straight Flush source it.
+
+When already at the property for a leak detection inspection, Straight Flush can look at the main shutoff, provide a complimentary installation estimate, and answer questions about devices the homeowner is considering.
+
 ## How a leak detection visit actually works
 
 
@@ -213,7 +229,7 @@ Understanding your options once the leak is found.
 
 
 
-Most homes: $365 to $525. What moves the price, and when insurance reimburses it.
+Defined insurance documentation inspection: $350. Other or more specialized diagnostic scopes may vary.
 
  [See the cost guide →](https://straightflushplumbingoc.com/guides/leak-detection-cost.html)
 
@@ -271,7 +287,7 @@ If you are filing an insurance claim, insurance typically reimburses the leak de
  How much does leak detection cost? +
 
 
-For most Orange County homes, leak detection runs $365 to $525. Where you fall depends on the type of leak, how deep it sits, and how accessible the plumbing is, and we give you a clear number before we schedule the visit. Lance will walk you through what to expect for your specific situation, and our leak detection cost guide explains the factors that affect price.
+Leak detection services generally range from $350 to $550, depending on the type and scope of testing, access, and conditions at the property. The defined insurance documentation inspection is $350 and includes pressure testing, acoustic leak detection, infrared imaging, and a detailed written report. We confirm the applicable scope and price before scheduling.
 
 
 

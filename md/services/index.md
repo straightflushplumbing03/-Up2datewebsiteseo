@@ -44,6 +44,16 @@ Acoustic, electronic & thermal detection that finds hidden leaks before any demo
 
 
 
+### Smart Water Leak Detection & Shutoff
+
+
+
+Automatic leak detection and shutoff device installation, including estimates for Moen Flo and other compatible systems.
+
+ [Learn more →](https://straightflushplumbingoc.com/services/leak-detection.html#smart-water-shutoff)
+
+
+
 ### Slab Leak Detection
 
 
