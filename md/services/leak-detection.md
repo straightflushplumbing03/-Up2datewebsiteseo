@@ -225,7 +225,7 @@ Understanding your options once the leak is found.
 
 
 
-Most homes: $365 to $525. What moves the price, and when insurance reimburses it.
+Defined insurance documentation inspection: $350. Other or more specialized diagnostic scopes may vary.
 
  [See the cost guide →](https://straightflushplumbingoc.com/guides/leak-detection-cost.html)
 
