@@ -2,7 +2,7 @@
 
 > AI-readable Markdown mirror of the canonical HTML page: https://straightflushplumbingoc.com/services/leak-detection.html
 > Section: Services
-> Summary: South Orange County leak detection with a defined $350 insurance documentation inspection including pressure testing, acoustic listening, infrared imaging and a written report, plus estimates for smart water shutoff device installation.
+> Summary: South Orange County leak detection generally ranges from $350 to $550 depending on scope and conditions. The defined $350 insurance documentation inspection includes pressure testing, acoustic listening, infrared imaging and a written report, plus estimates for smart water shutoff device installation.
 
 ---
 [Home](https://straightflushplumbingoc.com/) › Leak Detection
@@ -114,6 +114,10 @@ Sensor-based tracing follows the exact path of a pipe, narrowing down the access
 
  Our process
 
+
+## Leak detection pricing: $350 to $550
+
+Leak detection services generally range from $350 to $550, depending on the type and scope of testing, access, and conditions at the property. We confirm the applicable scope and price before scheduling.
 
 ## Insurance documentation leak detection inspection: $350
 
@@ -283,7 +287,7 @@ If you are filing an insurance claim, insurance typically reimburses the leak de
  How much does leak detection cost? +
 
 
-For most Orange County homes, leak detection runs $365 to $525. Where you fall depends on the type of leak, how deep it sits, and how accessible the plumbing is, and we give you a clear number before we schedule the visit. Lance will walk you through what to expect for your specific situation, and our leak detection cost guide explains the factors that affect price.
+Leak detection services generally range from $350 to $550, depending on the type and scope of testing, access, and conditions at the property. The defined insurance documentation inspection is $350 and includes pressure testing, acoustic leak detection, infrared imaging, and a detailed written report. We confirm the applicable scope and price before scheduling.
 
 
 
