@@ -1,0 +1,29 @@
+platform,category,website,priority,estimated_cost,owner_verification_required,status,public_profile_url,website_link_live,link_attribute,last_checked,notes
+Google Business Profile,Maps,https://www.google.com/business/,1,0,yes,Not started,,,,,
+Bing Places,Maps,https://www.bingplaces.com/,1,0,yes,Not started,,,,,
+Apple Business Connect,Maps,https://businessconnect.apple.com/,1,0,yes,Not started,,,,,
+Yelp for Business,Directory,https://biz.yelp.com/,1,0,yes,Not started,,,,,
+Nextdoor,Local,https://business.nextdoor.com/,1,0,yes,Not started,,,,,
+Facebook,Social,https://www.facebook.com/pages/create/,1,0,yes,Not started,,,,,
+LinkedIn,Social,https://www.linkedin.com/,2,0,yes,Not started,,,,,
+YouTube,Social,https://www.youtube.com/,2,0,yes,Not started,,,,,
+BBB,Directory,https://www.bbb.org/,2,0,yes,Not started,,,,,Confirm no paid accreditation
+BuildZoom,Contractor,https://www.buildzoom.com/,2,0,yes,Not started,,,,,Verify free profile/link terms
+Angi,Home services,https://www.angi.com/,3,0,yes,Not started,,,,,Do not buy leads or upgrades
+HomeAdvisor,Home services,https://www.homeadvisor.com/,3,0,yes,Not started,,,,,Verify current signup and pricing
+Thumbtack,Home services,https://www.thumbtack.com/,3,0,yes,Not started,,,,,Avoid paid leads
+Porch,Home services,https://porch.com/,3,0,yes,Not started,,,,,
+Houzz,Home services,https://www.houzz.com/,3,0,yes,Not started,,,,,
+Yellow Pages,Directory,https://www.yellowpages.com/,3,0,yes,Not started,,,,,
+Superpages,Directory,https://www.superpages.com/,4,0,yes,Not started,,,,,
+Manta,Directory,https://www.manta.com/,3,0,yes,Not started,,,,,
+Chamber of Commerce,Directory,https://www.chamberofcommerce.com/,3,0,yes,Not started,,,,,
+Alignable,Local business network,https://www.alignable.com/,3,0,yes,Not started,,,,,
+Foursquare,Data directory,https://foursquare.com/,4,0,yes,Not started,,,,,
+MapQuest,Maps,https://www.mapquest.com/,4,0,yes,Not started,,,,,
+Brownbook,Directory,https://www.brownbook.net/,4,0,yes,Not started,,,,,
+Hotfrog,Directory,https://www.hotfrog.com/,4,0,yes,Not started,,,,,
+Cylex,Directory,https://www.cylex.us.com/,4,0,yes,Not started,,,,,
+Local chambers,Local editorial,https://www.chamberofcommerce.com/,2,0,yes,Outreach lead,,,,,Check each local chamber; membership may cost
+Uponor locator,Manufacturer,https://www.uponor.com/,3,0,yes,Eligibility check,,,,,Only if qualified
+Bradford White locator,Manufacturer,https://www.bradfordwhite.com/,3,0,yes,Eligibility check,,,,,Only if qualified
